@@ -1,0 +1,8 @@
+{
+  "scope": "宿主导入表解析器，同时校验模块哈希、符号哈希与实体种类（func/memory/table/global），拒绝种类不匹配。",
+  "domain": "模块 ID、符号 ID 与种类 1..4 匹配组合共 36 组导入解析用例。",
+  "mutant": [
+    "        if t.mod_ids[i] == mod_id && t.sym_ids[i] == sym_id && t.kinds[i] == kind {",
+    "        if t.mod_ids[i] == mod_id && t.sym_ids[i] == sym_id {"
+  ]
+}
