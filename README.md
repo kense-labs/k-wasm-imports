@@ -1,6 +1,6 @@
 # k-wasm-imports
 
-K1048 · 宿主导入表 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1048 · 宿主导入表 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 宿主导入表解析器，同时校验模块哈希、符号哈希与实体种类（func/memory/table/global），拒绝种类不匹配。
 
@@ -11,7 +11,7 @@ K1048 · 宿主导入表 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import wasm_imports;`：
 
 ```sh
-k add kense-labs/k-wasm-imports --version "^0.1.0"
+k add kense-labs/k-wasm-imports --version "^0.1.1"
 k lock
 k audit
 ```
