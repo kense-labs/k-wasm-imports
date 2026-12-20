@@ -1,7 +1,7 @@
 namespace wasm_imports;
 
 import std;
-import .internal.core;
+import .internal.wasm_imports_core;
 
 struct ImportTable {
     count:   i64    = 2,
@@ -24,7 +24,7 @@ fn imports_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn resolve_import(t: const ImportTable&, mod_id: i64, sym_id: i64, kind: i64) -> ResolvedImport {
-    if mod_id <= 0 || sym_id <= 0 || !core::kind_valid(kind) {
+    if mod_id <= 0 || sym_id <= 0 || !wasm_imports_core::kind_valid(kind) {
         return ResolvedImport { ok: false, rc: 1, target_id: 0 };
     }
     for i in 0..t.count {
