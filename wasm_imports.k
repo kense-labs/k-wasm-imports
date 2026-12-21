@@ -29,7 +29,7 @@ fn resolve_import(t: const ImportTable&, mod_id: i64, sym_id: i64, kind: i64) ->
     }
     for i in 0..t.count {
         if t.mod_ids[i] == mod_id && t.sym_ids[i] == sym_id && t.kinds[i] == kind {
-            return ResolvedImport { ok: true, rc: 0, target_id: t.targets[i] };
+            return ResolvedImport { ok: true, rc: 0, target_id: t.targets[(i) & 7] };
         }
     }
     return ResolvedImport { ok: false, rc: 2, target_id: 0 };
